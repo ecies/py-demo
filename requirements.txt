@@ -49,7 +49,7 @@ multidict==6.6.3
     # via litestar
 multipart==1.2.1
     # via litestar
-polyfactory==2.22.1
+polyfactory==2.22.2
     # via litestar
 pycryptodome==3.23.0
     # via eciespy
