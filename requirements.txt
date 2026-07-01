@@ -29,7 +29,7 @@ httpcore==1.0.9
     # via httpx
 httpx==0.28.1
     # via litestar
-idna==3.10
+idna==3.18
     # via
     #   anyio
     #   httpx
