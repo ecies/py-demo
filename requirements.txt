@@ -71,7 +71,7 @@ typing-extensions==4.14.1
     #   litestar
     #   polyfactory
     #   rich-click
-tzdata==2025.2
+tzdata==2026.2
     # via faker
 uvicorn==0.35.0
     # via eciespy-demo
